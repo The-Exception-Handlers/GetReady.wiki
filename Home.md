@@ -1,4 +1,4 @@
-**# Welcome to the GetReady wiki!**
+**Welcome to the GetReady wiki!**
 
 
 
