@@ -1,2 +1,0 @@
-#What is Get Ready?
-Get Ready is a video game tournament management website/webapp that enables event organizers to make tournaments and allows players to enter them. Organizers can then do seeding for the initial match ups. Once the tournament begins, the organizer will track the winners and loser of each match until the winner is determined. 
