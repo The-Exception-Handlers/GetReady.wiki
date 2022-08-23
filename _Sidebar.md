@@ -1,1 +1,1 @@
-* Home
+* [Home](https://github.com/The-Exception-Handlers/GetReady/wiki)
