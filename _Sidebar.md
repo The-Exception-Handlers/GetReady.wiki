@@ -1,3 +1,3 @@
 # Quick Links
-Scrum Documentation
-Software Architecture and Design
+* Scrum Documentation
+* Software Architecture and Design
