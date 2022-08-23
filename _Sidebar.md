@@ -1,1 +1,3 @@
-* [Home](https://github.com/The-Exception-Handlers/GetReady/wiki)
+# Quick Links
+Scrum Documentation
+Software Architecture and Design
