@@ -1,6 +1,6 @@
 This project is being developed using an agile project management methodology.  
    
-Check out our [requirements analysis](https://tree.taiga.io/project/sesh26-get-ready/backlog) using Taiga project management software, to view our sprint progress and user stories.  
+We are using Taiga project management software, to track our sprint progress and user stories. Check out our [requirements analysis](https://tree.taiga.io/project/sesh26-get-ready/backlog).  
 
 # Proof of Scrum
 * [Sprint Planning Minutes](https://app.dailybot.com/forms/46929c1a-82b9-4a04-9dae-0e7a2037df1d/responses#modal-1)
