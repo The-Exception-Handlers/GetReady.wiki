@@ -3,6 +3,10 @@ This project is being developed using an agile project management methodology.
 Check out our [requirements analysis](https://tree.taiga.io/project/sesh26-get-ready/backlog) using Taiga project management software, to view our sprint progress and user stories.  
 
 # Proof of Scrum
+* [Sprint Planning Minutes](https://app.dailybot.com/forms/46929c1a-82b9-4a04-9dae-0e7a2037df1d/responses#modal-1)
+* [Sprint Reviews](https://app.dailybot.com/forms/7b3131b0-d6ce-4846-9f66-668027224eb0/responses)
+* [Sprint Retrospectives](https://app.dailybot.com/forms/fc6080cd-032d-447c-99e2-3dd3e2e80e06/responses)
+
 ## Daily Scrum
 *Files will be uploaded upon sprint completion*
 * Sprint 1
@@ -10,9 +14,5 @@ Check out our [requirements analysis](https://tree.taiga.io/project/sesh26-get-r
 * Sprint 3
 * Sprint 4
 
-***
 
-* [Sprint Planning Minutes](https://app.dailybot.com/forms/46929c1a-82b9-4a04-9dae-0e7a2037df1d/responses#modal-1)
-* [Sprint Reviews](https://app.dailybot.com/forms/7b3131b0-d6ce-4846-9f66-668027224eb0/responses)
-* [Sprint Retrospectives](https://app.dailybot.com/forms/fc6080cd-032d-447c-99e2-3dd3e2e80e06/responses)
 
