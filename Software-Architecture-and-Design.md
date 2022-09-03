@@ -12,7 +12,10 @@ The Get Ready web app will use a client-server - REST architecture style. The fo
 
 # Viewpoint Descriptions 
 ## Logical View
-### State Diagram
+### Class Diagram
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/69593910/188290700-364fb630-8456-4b69-853e-c73faaa6a562.jpg" />
+</p>
 
 ## Process View
 ### Activity Diagrams
