@@ -28,5 +28,6 @@ The Get Ready web app will use a client-server - REST architecture style. The fo
 
 ## Scenarios/Use Case View
 ### Use Case Diagram   
-![UseCase1](https://user-images.githubusercontent.com/69593910/186523357-4454385f-82c9-49f3-90dc-501a4c57b27e.jpg)
+![UseCase1](https://user-images.githubusercontent.com/69593910/188281102-55ca5b6c-b739-4761-b85c-66af4bae3765.jpg)
+
 
