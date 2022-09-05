@@ -9,11 +9,6 @@ We are using Taiga project management software, to track our sprint progress and
 * [Sprint Retrospectives](https://app.dailybot.com/forms/fc6080cd-032d-447c-99e2-3dd3e2e80e06/responses)
 
 ## Daily Scrum
-*Files will be uploaded upon sprint completion*
-* Sprint 1
-* Sprint 2
-* Sprint 3
-* Sprint 4
-
+[Link to Daily Scrum Channel on Discord](https://discord.com/channels/967445834595713038/1007309097214951505)
 
 
