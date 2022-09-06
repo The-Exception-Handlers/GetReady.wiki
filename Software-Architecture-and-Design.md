@@ -1,9 +1,9 @@
 # Software Architecture
-The Get Ready web app will use a client-server - REST architecture style. The following diagram illustrates the various services and frameworks used ti create the app.
+The Get Ready web app will use a client-server - REST architecture style. The following diagram illustrates the various services and frameworks used to create the app.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/69593910/188281048-002ec325-3a26-42fb-98e3-a21347adb59b.jpg" />
-<img src="https://user-images.githubusercontent.com/69593910/188496360-34630e03-a5d8-4448-a82c-8855bc6f3be8.png" alt="drawing" width="700"/>
+<img src="https://user-images.githubusercontent.com/69593910/188737003-b761d7a6-fd08-4f5f-8710-466f04bace96.jpg" alt="drawing" width="700"/>
 </p>
 
 # Database Diagram  
