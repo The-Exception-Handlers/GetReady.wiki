@@ -8,7 +8,7 @@ The Get Ready web app will use a client-server - REST architecture style. The fo
 
 # Database Diagram  
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/69593910/188278926-46019c82-0133-4c3e-a504-a64a5f35d9e0.jpg" />
+  <img src="https://user-images.githubusercontent.com/69593910/192338490-8897c020-91fb-4219-93a4-9a54bc155fbf.png" />
 </p>
 
 # Viewpoint Descriptions 
@@ -28,6 +28,16 @@ The Get Ready web app will use a client-server - REST architecture style. The fo
 **Create Profile**  
 <p align="center">
   <img src="https://user-images.githubusercontent.com/69593910/186523097-667fc07b-2afe-4a19-8dc1-1fb8df3e74f3.jpg" />
+</p>
+
+**Create Tournament**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/69593910/192338815-fd6c3e81-14a5-484d-b2c5-069acfd0a0ca.png" />
+</p>
+
+**Join/Leave Tournament**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/69593910/192338744-f8c7753f-51c4-402d-9280-dcbf11a98d8e.png" />
 </p>
 
 ## Development View
