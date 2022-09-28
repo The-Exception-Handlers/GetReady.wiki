@@ -14,11 +14,11 @@ We are using Taiga project management software, to track our sprint progress and
 * [Meeting 18/09](https://github.com/The-Exception-Handlers/GetReady/files/9640690/Meeting.2.txt)
 * [Meeting 24/09](https://github.com/The-Exception-Handlers/GetReady/files/9640692/Meeting.3.txt)
 
-# Backlog Refinement
-## Sprint 1
+## Backlog Refinement
+### Sprint 1
 * main project backlog user stories added to scrum board on taiga
 
-## Sprint 2
+### Sprint 2
 * navbar
 * create tournament
 * edit profile
@@ -27,7 +27,7 @@ We are using Taiga project management software, to track our sprint progress and
 * join tournament
 * leave tournament
 
-## Sprint 3
+### Sprint 3
 * when a user selects the view tournament details option, the user is presented with the tournament brackets - based on status of the tournament
 * the tournament creator can manage the tournament - choose the winner from the match-up to record the progress of the tournament
 * user can update tournament details if they are the tournament creator
