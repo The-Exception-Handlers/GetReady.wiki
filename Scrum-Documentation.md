@@ -23,7 +23,6 @@ We are using Taiga project management software, to track our sprint progress and
 * create tournament
 * edit profile
 * tournament brackets
-* update tournament details - change date, description, name, num participants
 * join tournament
 * leave tournament
 
