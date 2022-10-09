@@ -32,6 +32,7 @@ We are using Taiga project management software, to track our sprint progress and
 * user can update tournament details if they are the tournament creator
 * user can view all their created tournaments 
 * a user can search for a specific tournament using the search bar
+* a user can refine their search by game or tournament title
 
 ## Daily Scrum
 * [Link to Daily Scrum Channel on Discord](https://discord.com/channels/967445834595713038/1007309097214951505)
