@@ -27,10 +27,10 @@ We are using Taiga project management software, to track our sprint progress and
 * leave tournament
 
 ### Sprint 3
-* when a user selects the view tournament details option, the user is presented with the tournament brackets - based on status of the tournament
+* when a user selects the view tournament details option, the user is presented with the tournament brackets
 * user can update tournament details if they are the tournament creator
 * user can view all their created tournaments 
-* a user can search for a specific tournament using the search bar
+* a user can search for a specific tournaments using the search bar
 * a user can refine their search by game or tournament title
 
 ## Daily Scrum
