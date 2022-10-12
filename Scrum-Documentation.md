@@ -14,6 +14,9 @@ We are using Taiga project management software, to track our sprint progress and
 * [Meeting 18/09](https://github.com/The-Exception-Handlers/GetReady/files/9640690/Meeting.2.txt)
 * [Meeting 24/09](https://github.com/The-Exception-Handlers/GetReady/files/9640692/Meeting.3.txt)
 
+## Sprint 4
+* pending...
+
 ## Backlog Refinement
 ### Sprint 1
 * main project backlog user stories added to scrum board on taiga
@@ -32,6 +35,12 @@ We are using Taiga project management software, to track our sprint progress and
 * user can view all their created tournaments 
 * a user can search for a specific tournaments using the search bar
 * a user can refine their search by game or tournament title
+
+### Sprint 4
+* choose winner of bracket/match up
+* release tournament results
+* suggest new games for site game list
+* centralize tournament management dashboard
 
 ## Daily Scrum
 * [Link to Daily Scrum Channel on Discord](https://discord.com/channels/967445834595713038/1007309097214951505)
