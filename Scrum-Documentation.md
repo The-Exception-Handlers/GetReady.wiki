@@ -15,7 +15,8 @@ We are using Taiga project management software, to track our sprint progress and
 * [Meeting 24/09](https://github.com/The-Exception-Handlers/GetReady/files/9640692/Meeting.3.txt)
 
 ## Sprint 4
-* pending...
+* [Meeting 17/10](https://github.com/The-Exception-Handlers/GetReady/files/9802959/Meeting.17_10.txt)
+
 
 ## Backlog Refinement
 ### Sprint 1
