@@ -57,7 +57,7 @@ The Get Ready web app will use a client-server - REST architecture style. The fo
 
 **My Tournaments**
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/69593910/193686687-609d5aad-6bff-4a2a-9a08-643295258ee6.png" />
+  <img src="https://user-images.githubusercontent.com/69593910/196683672-58207d96-89df-4c11-bdb8-febb7862018d.jpg" />
 </p>
 
 **Details**
