@@ -42,7 +42,7 @@ The Get Ready web app will use a client-server - REST architecture style. The fo
 
 **Manage Tournament**
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/69593910/193686929-59e72739-0623-4a75-87c9-5c167d32a203.png" />
+  <img src="https://user-images.githubusercontent.com/69593910/196681560-81aa097a-2fc7-4dde-927e-2362bd3f5898.jpg" />
 </p>
 
 **Update Tournament Details**
@@ -52,12 +52,17 @@ The Get Ready web app will use a client-server - REST architecture style. The fo
 
 **Search Tournaments**
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/69593910/193686363-69d8362c-07eb-4099-969b-4cebbea0b07d.png" />
+  <img src="https://user-images.githubusercontent.com/69593910/196681655-dc01039b-00aa-4937-9262-a110b933b42b.jpg" />
 </p>
 
 **My Tournaments**
 <p align="center">
   <img src="https://user-images.githubusercontent.com/69593910/193686687-609d5aad-6bff-4a2a-9a08-643295258ee6.png" />
+</p>
+
+**Details**
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/69593910/196681986-4fcaedc5-09a6-48a5-befc-cef954480500.jpg" />
 </p>
 
 ## Development View
@@ -75,7 +80,6 @@ The Get Ready web app will use a client-server - REST architecture style. The fo
 ## Scenarios/Use Case View
 ### Use Case Diagram   
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/69593910/193686136-8dea2d60-6a5b-4404-9188-7a0abaaecd32.png" />
+  <img src="https://user-images.githubusercontent.com/69593910/196681743-7861d5a6-97a6-4ebf-aa45-bfd2944ecce1.jpg" />
 </p>
-
 
