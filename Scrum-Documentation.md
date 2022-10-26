@@ -16,7 +16,7 @@ We are using Taiga project management software, to track our sprint progress and
 
 ## Sprint 4
 * [Meeting 17/10](https://github.com/The-Exception-Handlers/GetReady/files/9802959/Meeting.17_10.txt)
-
+* [Meeting 26/10](https://github.com/The-Exception-Handlers/GetReady/files/9868824/Meeting.26_07.txt)
 
 ## Backlog Refinement
 ### Sprint 1
@@ -39,8 +39,8 @@ We are using Taiga project management software, to track our sprint progress and
 
 ### Sprint 4
 * choose winner of bracket/match up
-* release tournament results
-* suggest new games for site game list
+* end registration period so that no more participants can be added to the tournament
+* suggest new games for site game list - contact details for site admins
 * centralize tournament management dashboard
 
 ## Daily Scrum
