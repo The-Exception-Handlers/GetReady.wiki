@@ -1,1 +1,1 @@
-[Diagram Files](https://drive.google.com/drive/folders/1PJcC89h3rvSV-A3J1fRqfwxYqeWpZhET?usp=sharing)
+[Get Ready Google Drive Repo](https://drive.google.com/drive/folders/1PJcC89h3rvSV-A3J1fRqfwxYqeWpZhET?usp=sharing)
